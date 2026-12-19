@@ -16,5 +16,11 @@
     "address": "https://767-2687.com/trouble-card.json",
     "digest": "9d6a511dad55e96b39810c0213543ab00b7ce35220a14af127eda69c9e52e461",
     "listed": "2026-11-03"
+  },
+  {
+    "name": "TruceHQ",
+    "address": "https://trucehq.com/.well-known/briarwood-card.json",
+    "digest": "dc1ad20f2fd78577e5b8a3f89025188c4399b5c89506296cab9089c62ac05da6",
+    "listed": "2026-12-19"
   }
 ]
